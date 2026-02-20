@@ -1,0 +1,7 @@
+# © Copyright Independent Robotics Inc. 2023
+
+string synth_voice "triangle"
+string[] notes
+float32[] durations
+float32[] volumes
+---

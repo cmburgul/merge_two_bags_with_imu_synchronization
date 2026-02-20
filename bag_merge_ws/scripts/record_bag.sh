@@ -1,0 +1,1 @@
+ros2 bag record -a -o /media/cmb/WorkingData1/Barbados_2026/workdata/2026_01_28_10_22_37

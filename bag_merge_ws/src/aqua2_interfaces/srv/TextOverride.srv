@@ -1,0 +1,8 @@
+# © Copyright Independent Robotics Inc. 2023
+
+string value
+int32 size
+float64 time
+std_msgs/ColorRGBA color
+---
+string msg

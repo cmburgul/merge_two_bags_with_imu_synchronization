@@ -1,0 +1,5 @@
+# © Copyright Independent Robotics Inc. 2023
+
+float32 value
+---
+string msg

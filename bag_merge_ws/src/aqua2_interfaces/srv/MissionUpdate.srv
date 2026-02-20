@@ -1,0 +1,5 @@
+# © Copyright Independent Robotics Inc. 2023
+
+string mission_filename  # The filename for the mission
+---
+bool response # If they got the new mission

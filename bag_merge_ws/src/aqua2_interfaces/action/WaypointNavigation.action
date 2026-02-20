@@ -1,0 +1,21 @@
+# © Copyright Independent Robotics Inc. 2023
+# Defines Goal
+
+int8 coord_frame
+float32 target_x
+float32 target_y
+float32 target_depth
+float32 surge
+
+---
+
+# Defines Result
+
+bool target_reached
+
+---
+
+# Defines Feedback
+
+float32 dist_to_wp
+
