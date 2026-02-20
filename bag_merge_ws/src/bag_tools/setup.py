@@ -23,6 +23,7 @@ setup(
             'test_read_bags = bag_tools.test_read_bags:main',
             'test_all_topics = bag_tools.test_all_topics:main',
             'merge_bags = bag_tools.merge_bags:main',
+            'filter_bag = bag_tools.filter_bag:main',
         ],
     },
 )
